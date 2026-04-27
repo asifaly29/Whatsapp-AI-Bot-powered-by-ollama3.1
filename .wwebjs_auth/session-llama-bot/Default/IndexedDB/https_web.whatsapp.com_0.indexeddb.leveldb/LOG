@@ -1,0 +1,32 @@
+2026/04/26-19:37:00.780 32cc Creating DB C:\Users\SYS\Desktop\Intelligent Whatsapp Bot\.wwebjs_auth\session-llama-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/04/26-19:37:00.949 32cc Reusing MANIFEST C:\Users\SYS\Desktop\Intelligent Whatsapp Bot\.wwebjs_auth\session-llama-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/26-19:38:12.732 32cc Level-0 table #5: started
+2026/04/26-19:38:12.777 32cc Level-0 table #5: 998307 bytes OK
+2026/04/26-19:38:12.787 32cc Delete type=0 #3
+2026/04/26-19:38:20.394 32cc Level-0 table #7: started
+2026/04/26-19:38:20.451 32cc Level-0 table #7: 1141986 bytes OK
+2026/04/26-19:38:20.455 32cc Delete type=0 #4
+2026/04/26-19:38:20.463 32cc Compacting 1@1 + 1@2 files
+2026/04/26-19:38:20.563 32cc Generated table #8@1: 20832 keys, 1072555 bytes
+2026/04/26-19:38:20.563 32cc Compacted 1@1 + 1@2 files => 1072555 bytes
+2026/04/26-19:38:20.565 32cc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/26-19:38:20.566 32cc Delete type=2 #5
+2026/04/26-19:38:20.566 32cc Delete type=2 #7
+2026/04/26-19:43:39.971 32cc Level-0 table #10: started
+2026/04/26-19:43:40.018 32cc Level-0 table #10: 1278342 bytes OK
+2026/04/26-19:43:40.022 32cc Delete type=0 #6
+2026/04/26-19:43:54.809 32cc Compacting 1@1 + 1@2 files
+2026/04/26-19:43:54.904 32cc Generated table #11@1: 26945 keys, 1406149 bytes
+2026/04/26-19:43:54.905 32cc Compacted 1@1 + 1@2 files => 1406149 bytes
+2026/04/26-19:43:54.908 32cc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/26-19:43:54.909 32cc Delete type=2 #8
+2026/04/26-19:43:54.909 32cc Delete type=2 #10
+2026/04/26-20:09:48.628 32cc Level-0 table #13: started
+2026/04/26-20:09:48.666 32cc Level-0 table #13: 1462187 bytes OK
+2026/04/26-20:09:48.668 32cc Delete type=0 #9
+2026/04/26-20:10:03.914 32cc Compacting 1@1 + 1@2 files
+2026/04/26-20:10:03.995 32cc Generated table #14@1: 31418 keys, 1691891 bytes
+2026/04/26-20:10:03.995 32cc Compacted 1@1 + 1@2 files => 1691891 bytes
+2026/04/26-20:10:03.995 32cc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/26-20:10:03.996 32cc Delete type=2 #11
+2026/04/26-20:10:03.996 32cc Delete type=2 #13
